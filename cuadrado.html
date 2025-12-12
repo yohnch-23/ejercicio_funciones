@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicios Funciones</title>
+    <link rel="stylesheet" href="assets/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header></header>
+    <h1 class="titulo">EJERCICIOS FUNCIONES JAVASCRIPT</h1>
+
+    <h1>Figuras Planas</h1>
+    
+    <nav id="navbar-example2" class="navbar bg-body-tertiary px-3 mb-3">
+      <p>Figuras</p>
+      <ul class="nav nav-pills">
+        <li class="nav-item">
+          <a class="nav-link" href="triangulo.html">Triangulo</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="paralelogramo.html">Paralelogramo</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="rectangulo.html">Rectangulo</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="cuadrado.html">Cuadrado</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="rombo.html">Rombo</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="cometa.html">Cometa</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="trapecio.html">Trapecio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="circulo.html">Circulo</a>
+        </li>        
+      </ul>
+    </nav>
+
+    <h1 class="figurat">CUADRADO</h1>
+    <main>
+        <section>
+        <img class="imgt" src="imgs/cuadrado.png" alt="cuadrado">
+        </section>
+        <section class="perimetrot">
+            <h1 class="p"> Perimetro</h1>
+              <input type="number" placeholder="Ingrese Lado" id="Lado3">
+              <button onclick="perimetrocuadrado()" class="btn-calcular">Calcular Perimetro</button>          
+        </section>
+
+        <section class="areat">
+            <h1 class="a">Area</h1>
+            <input type="number" placeholder="Ingrese Lado" id="Lado4">
+            <button onclick="areacuadrado()" class="btn-calcular">Calcular Area</button>
+        </section>
+
+        <section class="volument">
+            <h1 class="v">Volumen</h1>
+            <input type="number" placeholder="Ingrese Lado" id="Lado5">
+            <button onclick="volumencuadrado()" class="btn-calcular">Calcular Volumen</button>
+        </section>
+    </main>
+
+    <footer>
+        <a href="indexinicio.html" class="btn-volver">Menu</a>
+    </footer>
+  </body>
+  <script type="text/javascript" src="assets/bootstrap.bundle.min.js"></script>
+  <script src="operaciones.js"></script>
+</html>

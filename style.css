@@ -1,0 +1,59 @@
+.titulo{
+    text-align: center;
+}
+
+/* Css Triangulo */
+.figurat{
+    text-align: center;
+    font-size: 30px;
+    
+}
+section{
+    border: solid 1px black;
+    width: 23vw;
+    height:50vh;
+    margin: auto;
+    
+}
+.imgt{
+    width: 100%;
+    height: 100%;
+}
+
+/* Boton Menu*/
+.btn-volver{   
+    display: inline-block;
+    padding: 10px ;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 2px solid white;
+    
+}
+main{
+    display: flex;
+}
+
+/*Boton Calcular*/
+.btn-calcular{
+    display: inline-block;
+    padding: 10px 10px;
+    background: rgb(43, 144, 238);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 2px solid black;  
+}
+
+footer{
+    text-align: center;
+    padding: 100px 0;
+ 
+}
+
+/*Titulos*/
+.p,.v,.a{
+    text-align: center;
+    
+}
